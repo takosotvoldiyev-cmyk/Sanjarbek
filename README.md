@@ -1,0 +1,2 @@
+# Sanjarbek
+Kiberxafsizlik
